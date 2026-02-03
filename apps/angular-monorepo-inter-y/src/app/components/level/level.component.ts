@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-level',
   imports: [],
   templateUrl: './level.component.html',
-  styleUrl: './level.component.css',
+  styleUrl: './level.component.scss',
 })
 export class LevelComponent {}

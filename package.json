@@ -2,7 +2,9 @@
   "name": "@angular-monorepo-y/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "nx:tree": "node scripts/list-nx-projects.js"
+  },
   "private": true,
   "dependencies": {
     "@angular/common": "~21.1.2",

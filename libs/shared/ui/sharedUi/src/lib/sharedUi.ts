@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   selector: 'lib-shared-ui',
   imports: [],
   templateUrl: './sharedUi.html',
-  styleUrl: './sharedUi.css',
+  styleUrl: './sharedUi.scss',
 })
 export class SharedUi {}

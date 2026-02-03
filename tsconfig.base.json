@@ -15,7 +15,8 @@
     "skipDefaultLibCheck": true,
     "baseUrl": ".",
     "paths": {
-      "@angular-monorepo-y/notFound": ["libs/notFound/src/index.ts"]
+      "@angular-monorepo-y/notFound": ["libs/notFound/src/index.ts"],
+      "@angular-monorepo-y/sharedUi": ["libs/shared/ui/sharedUi/src/index.ts"]
     }
   },
   "exclude": ["node_modules", "tmp"]

@@ -20,7 +20,10 @@
             "input": "apps/angular-monorepo-inter-y/public"
           }
         ],
-        "styles": ["apps/angular-monorepo-inter-y/src/styles.scss"]
+        "styles": [
+          "apps/angular-monorepo-inter-y/src/styles.scss",
+          "node_modules/bootstrap-icons/font/bootstrap-icons.css"
+        ]
       },
       "configurations": {
         "production": {

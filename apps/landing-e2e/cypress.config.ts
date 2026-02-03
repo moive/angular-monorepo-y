@@ -5,10 +5,10 @@ export default defineConfig({
     ...nxE2EPreset(__filename, {
       cypressDir: 'src',
       webServerCommands: {
-        default: 'npx nx run angular-monorepo-inter-y:serve',
-        production: 'npx nx run angular-monorepo-inter-y:serve-static',
+        default: 'npx nx run landing:serve',
+        production: 'npx nx run landing:serve-static',
       },
-      ciWebServerCommand: 'npx nx run angular-monorepo-inter-y:serve-static',
+      ciWebServerCommand: 'npx nx run landing:serve-static',
       ciBaseUrl: 'http://localhost:4200',
     }),
     baseUrl: 'http://localhost:4200',

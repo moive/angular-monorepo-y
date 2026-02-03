@@ -1,5 +1,5 @@
 {
-  "name": "angular-monorepo-inter-y",
+  "name": "landing",
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
   "prefix": "app",
@@ -54,10 +54,10 @@
       "executor": "@angular/build:dev-server",
       "configurations": {
         "production": {
-          "buildTarget": "angular-monorepo-inter-y:build:production"
+          "buildTarget": "landing:build:production"
         },
         "development": {
-          "buildTarget": "angular-monorepo-inter-y:build:development"
+          "buildTarget": "landing:build:development"
         }
       },
       "defaultConfiguration": "development"
@@ -73,7 +73,7 @@
       "continuous": true,
       "executor": "@nx/web:file-server",
       "options": {
-        "buildTarget": "angular-monorepo-inter-y:build",
+        "buildTarget": "landing:build",
         "port": 4200,
         "staticFilePath": "dist/apps/landing/browser",
         "spa": true

@@ -1,6 +1,6 @@
 import { getGreeting } from '../support/app.po';
 
-describe('angular-monorepo-inter-y-e2e', () => {
+describe('landing-e2e', () => {
   beforeEach(() => cy.visit('/'));
 
   it('should display welcome message', () => {

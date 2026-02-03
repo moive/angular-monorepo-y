@@ -15,19 +15,19 @@
 To run the dev server for your app, use:
 
 ```sh
-npx nx serve angular-monorepo-inter-y
+npx nx serve landing
 ```
 
 To create a production bundle:
 
 ```sh
-npx nx build angular-monorepo-inter-y
+npx nx build landing
 ```
 
 To see all available targets to run for a project, run:
 
 ```sh
-npx nx show project angular-monorepo-inter-y
+npx nx show project landing
 ```
 
 These targets are either [inferred automatically](https://nx.dev/concepts/inferred-tasks?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) or defined in the `project.json` or `package.json` files.
@@ -55,7 +55,7 @@ npx nx g @nx/angular:lib mylib
 To generate a new component
 
 ```sh
-npx nx g @nx/angular:component apps/angular-monorepo-inter-y/src/app/components/images/images --type=component
+npx nx g @nx/angular:component apps/landing/src/app/components/images/images --type=component
 ```
 
 You can use `npx nx list` to get a list of installed plugins. Then, run `npx nx list <plugin-name>` to learn about more specific capabilities of a particular plugin. Alternatively, [install Nx Console](https://nx.dev/getting-started/editor-setup?utm_source=nx_project&utm_medium=readme&utm_campaign=nx_projects) to browse plugins and generators in your IDE.

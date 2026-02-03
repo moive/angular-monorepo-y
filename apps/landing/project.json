@@ -3,25 +3,25 @@
   "$schema": "../../node_modules/nx/schemas/project-schema.json",
   "projectType": "application",
   "prefix": "app",
-  "sourceRoot": "apps/angular-monorepo-inter-y/src",
+  "sourceRoot": "apps/landing/src",
   "tags": [],
   "targets": {
     "build": {
       "executor": "@angular/build:application",
       "outputs": ["{options.outputPath}"],
       "options": {
-        "outputPath": "dist/apps/angular-monorepo-inter-y",
-        "browser": "apps/angular-monorepo-inter-y/src/main.ts",
-        "tsConfig": "apps/angular-monorepo-inter-y/tsconfig.app.json",
+        "outputPath": "dist/apps/landing",
+        "browser": "apps/landing/src/main.ts",
+        "tsConfig": "apps/landing/tsconfig.app.json",
         "inlineStyleLanguage": "scss",
         "assets": [
           {
             "glob": "**/*",
-            "input": "apps/angular-monorepo-inter-y/public"
+            "input": "apps/landing/public"
           }
         ],
         "styles": [
-          "apps/angular-monorepo-inter-y/src/styles.scss",
+          "apps/landing/src/styles.scss",
           "node_modules/bootstrap-icons/font/bootstrap-icons.css"
         ]
       },
@@ -75,7 +75,7 @@
       "options": {
         "buildTarget": "angular-monorepo-inter-y:build",
         "port": 4200,
-        "staticFilePath": "dist/apps/angular-monorepo-inter-y/browser",
+        "staticFilePath": "dist/apps/landing/browser",
         "spa": true
       }
     }

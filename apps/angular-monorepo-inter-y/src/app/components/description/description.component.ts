@@ -4,6 +4,6 @@ import { Component } from '@angular/core';
   selector: 'app-description',
   imports: [],
   templateUrl: './description.component.html',
-  styleUrl: './description.component.css',
+  styleUrl: './description.component.scss',
 })
 export class DescriptionComponent {}

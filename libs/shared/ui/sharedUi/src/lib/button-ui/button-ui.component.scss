@@ -1,0 +1,12 @@
+button {
+  cursor: pointer;
+  border: none;
+  padding: 0.5rem 1rem;
+  font-size: 1.3rem;
+  background-color: tomato;
+  color: snow;
+  font-weight: bold;
+  &.rounded {
+    border-radius: 0.7rem;
+  }
+}

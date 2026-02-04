@@ -1,1 +1,6 @@
-<button class="btn btn-primary">Home</button>
+@if (isPrimary()) {
+  <button [ngClass]="roundedClass" libPrimary>Home primary</button>
+}
+@if (!isPrimary()) {
+  <button [ngClass]="roundedClass">Home primary</button>
+}

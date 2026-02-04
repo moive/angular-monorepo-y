@@ -1,0 +1,9 @@
+{
+  "nx-console": {
+    "initialGitRef": {
+      "ref": "8a2057a4053363baea351d06615568bf9ffcef1b",
+      "subject": "test(e2e): fix landing and store e2e tests"
+    },
+    "targetVersion": "latest"
+  }
+}
